@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bursary Briefing</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f7f6f2;font-family:Arial,Helvetica,sans-serif;color:#263238;">
+    <!-- Gophish open tracking image can be enabled from the Gophish UI. -->
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f7f6f2;padding:24px 0;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:800px;background:#ffffff;border:1px solid #e0ded6;">
+            <tr>
+              <td style="padding:22px 28px;border-bottom:4px solid #7b6b3a;">
+                <img src="IMG_LOGO" width="140" alt="Organisation Logo" style="display:block;border:0;max-width:140px;height:auto;">
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:28px;line-height:1.55;font-size:15px;">
+                <p style="margin:0 0 16px;">Dear {{.FirstName}} {{.LastName}},</p>
+                <p style="margin:0 0 16px;">EduBridge Advisory Group has prepared a fictional briefing pack for <strong>[EVENT_NAME]</strong>. The briefing covers general bursary-awareness discussion points for school information sessions.</p>
+                <p style="margin:0 0 20px;">No learner records, ID numbers, or financial details are required for this invitation.</p>
+                <table role="presentation" cellpadding="0" cellspacing="0" style="margin:22px 0 10px;">
+                  <tr>
+                    <td bgcolor="#7b6b3a" style="border-radius:4px;">
+                      <a href="{{.URL}}" style="display:inline-block;padding:12px 20px;color:#ffffff;text-decoration:none;font-weight:bold;">Download Briefing Pack</a>
+                    </td>
+                  </tr>
+                </table>
+                <p style="margin:0 0 24px;font-size:13px;">Text link: <a href="{{.URL}}" style="color:#7b6b3a;">Download the briefing pack</a>.</p>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:26px;border-top:1px solid #e4e8ed;padding-top:18px;">
+                  <tr>
+                    <td width="82" valign="top">
+                      <img src="IMG_SIGNATURE" width="70" alt="Signature" style="display:block;border:0;height:auto;">
+                    </td>
+                    <td valign="top" style="font-size:14px;line-height:1.45;color:#37474f;">
+                      <strong>[SENDER_NAME]</strong>
+                      <br>
+                      [SENDER_TITLE]
+                      <br>
+                      <a href="mailto:[SENDER_EMAIL]" style="color:#7b6b3a;text-decoration:none;">[SENDER_EMAIL]</a>
+                      <br>
+                      [FICTIONAL_ORG]
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:16px 28px;background:#f0eee7;font-size:12px;color:#607d8b;">
+                <img src="IMG_FOOTER" width="120" alt="Footer mark" style="display:block;border:0;margin-bottom:8px;height:auto;">
+                Fictional bursary briefing notice for authorised awareness testing.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

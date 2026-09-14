@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conference Invitation</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f4f6f8;font-family:Arial,Helvetica,sans-serif;color:#263238;">
+    <!-- Gophish open tracking image can be enabled from the Gophish UI. -->
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f6f8;padding:24px 0;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:800px;background:#ffffff;border:1px solid #dde3ea;">
+            <tr>
+              <td style="padding:22px 28px;border-bottom:4px solid #455a64;">
+                <img src="IMG_LOGO" width="140" alt="Organisation Logo" style="display:block;border:0;max-width:140px;height:auto;">
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:28px;line-height:1.55;font-size:15px;">
+                <p style="margin:0 0 16px;">Dear {{.FirstName}},</p>
+                <p style="margin:0 0 16px;">The National Learning Symposium Office is circulating the invitation PDF for <strong>[EVENT_NAME]</strong>, a fictional education conference for school leaders and academic teams.</p>
+                <p style="margin:0 0 20px;">The programme is scheduled for <strong>[EVENT_DATE]</strong> at <strong>[EVENT_TIME]</strong>.</p>
+                <table role="presentation" cellpadding="0" cellspacing="0" style="margin:22px 0 10px;">
+                  <tr>
+                    <td bgcolor="#455a64" style="border-radius:4px;">
+                      <a href="{{.URL}}" style="display:inline-block;padding:12px 20px;color:#ffffff;text-decoration:none;font-weight:bold;">Download Invitation PDF</a>
+                    </td>
+                  </tr>
+                </table>
+                <p style="margin:0 0 24px;font-size:13px;">If the button does not open, use this link: <a href="{{.URL}}" style="color:#455a64;">Download the invitation PDF</a>.</p>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:26px;border-top:1px solid #e4e8ed;padding-top:18px;">
+                  <tr>
+                    <td width="82" valign="top">
+                      <img src="IMG_SIGNATURE" width="70" alt="Signature" style="display:block;border:0;height:auto;">
+                    </td>
+                    <td valign="top" style="font-size:14px;line-height:1.45;color:#37474f;">
+                      <strong>[SENDER_NAME]</strong>
+                      <br>
+                      [SENDER_TITLE]
+                      <br>
+                      <a href="mailto:[SENDER_EMAIL]" style="color:#455a64;text-decoration:none;">[SENDER_EMAIL]</a>
+                      <br>
+                      [FICTIONAL_ORG]
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:16px 28px;background:#eef2f6;font-size:12px;color:#607d8b;">
+                <img src="IMG_FOOTER" width="120" alt="Footer mark" style="display:block;border:0;margin-bottom:8px;height:auto;">
+                PDF tracking is represented by a tracked download link.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

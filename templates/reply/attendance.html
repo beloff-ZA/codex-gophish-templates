@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance Confirmation</title>
+  </head>
+  <body style="margin:0;padding:0;background:#f6f4f1;font-family:Arial,Helvetica,sans-serif;color:#263238;">
+    <!-- Gophish open tracking image can be enabled from the Gophish UI. -->
+    <!-- Reply tracking requires mailbox monitoring outside standard Gophish click tracking. -->
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f6f4f1;padding:24px 0;">
+      <tr>
+        <td align="center">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:800px;background:#ffffff;border:1px solid #e2ddd5;">
+            <tr>
+              <td style="padding:22px 28px;border-bottom:4px solid #94694d;">
+                <img src="IMG_LOGO" width="140" alt="Organisation Logo" style="display:block;border:0;max-width:140px;height:auto;">
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:28px;line-height:1.55;font-size:15px;">
+                <p style="margin:0 0 16px;">Dear {{.FirstName}} {{.LastName}},</p>
+                <p style="margin:0 0 16px;">Academic Pathways Office is finalising attendance notes for <strong>[EVENT_NAME]</strong>, a fictional information session for education staff.</p>
+                <p style="margin:0 0 16px;">Please reply with one option only: <strong>in person</strong>, <strong>online</strong>, or <strong>unable to attend</strong>.</p>
+                <p style="margin:0 0 24px;">Please do not include passwords, personal phone numbers, learner details, or confidential school records in your reply.</p>
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:26px;border-top:1px solid #e4e8ed;padding-top:18px;">
+                  <tr>
+                    <td width="82" valign="top">
+                      <img src="IMG_SIGNATURE" width="70" alt="Signature" style="display:block;border:0;height:auto;">
+                    </td>
+                    <td valign="top" style="font-size:14px;line-height:1.45;color:#37474f;">
+                      <strong>[SENDER_NAME]</strong>
+                      <br>
+                      [SENDER_TITLE]
+                      <br>
+                      <a href="mailto:[SENDER_EMAIL]" style="color:#94694d;text-decoration:none;">[SENDER_EMAIL]</a>
+                      <br>
+                      [FICTIONAL_ORG]
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:16px 28px;background:#f0ebe4;font-size:12px;color:#607d8b;">
+                <img src="IMG_FOOTER" width="120" alt="Footer mark" style="display:block;border:0;margin-bottom:8px;height:auto;">
+                Reply-based attendance note for authorised awareness testing.
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
